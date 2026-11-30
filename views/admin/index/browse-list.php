@@ -34,7 +34,7 @@
                 </td>
                 <td><?php echo metadata('simple_pages_page', 'slug'); ?></td>
                 <td><?php echo __('<strong>%1$s</strong> on %2$s',
-                    metadata('simple_pages_page', 'modified_username'),
+                    metadata('simple_pages_page', 'modified_username') ?: __('An unknown user'),
                     html_escape(format_date(metadata('simple_pages_page', 'updated'), Zend_Date::DATETIME_SHORT))); ?>
                 </td>
             </tr>
