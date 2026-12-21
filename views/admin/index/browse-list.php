@@ -1,5 +1,5 @@
 <div class="table-responsive">
-    <table class="full">
+    <table class="full" aria-labelledby="content-heading">
         <thead>
             <tr>
                 <?php echo browse_sort_links(array(
