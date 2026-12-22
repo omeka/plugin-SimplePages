@@ -185,17 +185,9 @@ class SimplePagesPage extends Omeka_Record_AbstractRecord implements Zend_Acl_Re
     {
         switch($property) {
             case 'created_username':
-                $createdByUser = $this->getCreatedByUser();
-                if ($createdByUser) {
-                    return $createdByUser->username;
-                }
-                return '';
+                return $this->getCreatedByUser()->username ?? '';
             case 'modified_username':
-                $modifiedByUser = $this->getModifiedByUser();
-                if ($modifiedByUser) {
-                    return $modifiedByUser->username;
-                }
-                return '';
+                return $this->getModifiedByUser()->username ?? '';
             default:
                 return parent::getProperty($property);
         }
